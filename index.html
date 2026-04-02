@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Granny's Expertise — Donuts & Breakfast</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="top-tag">Sewing is the best</div>
+    <div class="brand">Granny's Expertise — Doughnuts & Breakfast</div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="drinks.html">Drinks</a>
+      <a href="meals.html">Meals</a>
+      <button id="view-cart">Cart (0)</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="slideshow" id="slideshow">
+        <div class="slide" data-title="Classic Donut" data-price="1.50" style="background-image:url('d.png')">
+          <div class="slide-overlay">
+            <h2>Classic Donut</h2>
+            <p>Glazed, fresh-baked</p>
+            <div class="slide-actions">
+              <button class="choose-btn">Choose</button>
+            </div>
+          </div>
+        </div>
+        <div class="slide" data-title="Breakfast Bagel" data-price="4.25" style="background-image:url('z.png')">
+          <div class="slide-overlay">
+            <h2>Breakfast Bagel</h2>
+            <p>Toasted with choice of add-ins</p>
+            <div class="slide-actions">
+              <button class="choose-btn">Choose</button>
+            </div>
+          </div>
+        </div>
+        <div class="slide" data-title="Strawberry Shake" data-price="3.75" style="background-image:url('b.png')">
+          <div class="slide-overlay">
+            <h2>Strawberry Shake</h2>
+            <p>Thick & creamy</p>
+            <div class="slide-actions">
+              <button class="choose-btn">Choose</button>
+            </div>
+          </div>
+        </div>
+        <button class="slide-nav prev">◀</button>
+        <button class="slide-nav next">▶</button>
+      </div>
+      <div class="hero-ctas">
+        <a class="btn" href="drinks.html">See Drinks</a>
+        <a class="btn" href="meals.html">See Meals</a>
+      </div>
+    </section>
+    <section class="location" aria-labelledby="location-title">
+      <h3 id="location-title">Location</h3>
+      <p>12341 Harbor Blvd, Garden Grove, CA 92840</p>
+      <div class="map-responsive">
+        <iframe src="https://www.google.com/maps?q=12341+Harbor+Blvd+Garden Grove+USA&output=embed" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <section class="features">
+      <h3>Quick Picks</h3>
+      <div class="cards">
+        <div class="card" data-title="Banana Smoothie" data-price="3.50">
+          <img src="n.png" alt="Banana Smoothie">
+          <h4>Banana Smoothie</h4>
+          <button class="choose-btn">Choose</button>
+        </div>
+        <div class="card" data-title="Maple Bacon Bagel" data-price="5.00">
+          <img src="c.png" alt="Bagel">
+          <h4>Maple Bacon Bagel</h4>
+          <button class="choose-btn">Choose</button>
+        </div>
+        <div class="card" data-title="Chocolate Donut" data-price="1.75">
+          <img src="s.png" alt="Donut">
+          <h4>Chocolate Donut</h4>
+          <button class="choose-btn">Choose</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h3>Contact / Place an Order</h3>
+      <form id="contact-form">
+        <label>Name<input type="text" name="name" required></label>
+        <label>Phone or Email<input type="text" name="contact" required></label>
+        <label>Message<textarea name="message"></textarea></label>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">© Granny's Expertise — All rights reserved</div>
+  </footer>
+
+  <!-- Product modal -->
+  <div id="product-modal" class="modal hidden">
+    <div class="modal-content">
+      <button class="modal-close">✕</button>
+      <h3 id="modal-title"></h3>
+      <p id="modal-price"></p>
+      <div id="modal-options"></div>
+      <div class="modal-actions">
+        <button id="add-to-cart" class="btn">Add to Cart</button>
+        <a href="drinks.html" class="btn alt">See Drinks</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

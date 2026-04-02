@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Drinks — Granny's Expertise</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="top-tag">Sewing is the best</div>
+    <div class="brand">Granny's Expertise — Drinks</div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="drinks.html">Drinks</a>
+      <a href="meals.html">Meals</a>
+      <button id="view-cart">Cart (0)</button>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <h1>Shakes, Smoothies & Beverages</h1>
+    <div class="product-grid">
+      <div class="product-card" data-category="shake" data-title="Chocolate Shake" data-price="3.75">
+        <img src="m.png">
+        <h4>Chocolate Shake</h4>
+        <p>$3.75</p>
+        <button class="choose-btn">Choose</button>
+      </div>
+      <div class="product-card" data-category="smoothie" data-title="Banana Smoothie" data-price="3.50">
+        <img src="n.png">
+        <h4>Banana Smoothie</h4>
+        <p>$3.50</p>
+        <button class="choose-btn">Choose</button>
+      </div>
+      <div class="product-card" data-category="beverage" data-title="Iced Coffee" data-price="2.50">
+        <img src="l.png">
+        <h4>Iced Coffee</h4>
+        <p>$2.50</p>
+        <button class="choose-btn">Choose</button>
+      </div>
+    </div>
+  </main>
+
+  <div id="product-modal" class="modal hidden">
+    <div class="modal-content">
+      <button class="modal-close">✕</button>
+      <h3 id="modal-title"></h3>
+      <p id="modal-price"></p>
+      <div id="modal-options"></div>
+      <div class="modal-actions">
+        <button id="add-to-cart" class="btn">Add to Cart</button>
+        <a href="meals.html" class="btn alt">See Meals</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
